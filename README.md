@@ -139,7 +139,7 @@ I'm always up for collaborating on interesting **GitHub projects** — especiall
 
 <p align="center">
   <a href="mailto:ksenghani16@gmail.com"><img src="https://img.shields.io/badge/Email-ksenghani16%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/khushi-senghani-907735358"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 <p align="center"><i>⭐️ Thanks for stopping by — feel free to explore my pinned repos below, and let's build something together!</i></p>
